@@ -31,6 +31,11 @@ def main():
 
         screen.fill("black")
 
+        for asteroid in asteroids:
+            if asteroid.collision(player):
+                print("Game over!")
+                raise SystemExit
+
         for drawer in drawable:
             drawer.draw(screen)
 
